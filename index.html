@@ -151,6 +151,87 @@
     footer p {
       margin: 5px 0;
     }
+
+  @media (max-width: 768px) {
+  header h1 {
+    font-size: 2rem;
+  }
+
+  nav a {
+    margin: 0 10px;
+    font-size: 0.9rem;
+  }
+
+  .hero {
+    padding: 40px 15px;
+  }
+
+  .hero h2 {
+    font-size: 1.5rem;
+  }
+
+  .product-list {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .product {
+    width: 45%;
+  }
+}
+
+/* For mobile phones (width ≤ 480px) */
+@media (max-width: 480px) {
+  header {
+    padding: 30px 10px;
+  }
+
+  header h1 {
+    font-size: 1.6rem;
+  }
+
+  header p {
+    font-size: 0.9rem;
+  }
+
+  nav {
+    padding: 8px;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 5px 8px;
+    font-size: 0.85rem;
+  }
+
+  .hero {
+    padding: 30px 10px;
+  }
+
+  .hero h2 {
+    font-size: 1.3rem;
+  }
+
+  .hero p {
+    font-size: 0.9rem;
+  }
+
+  .product-list {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .product {
+    width: 80%;
+  }
+
+  footer {
+    font-size: 0.8rem;
+    padding: 15px 5px;
+  }
+}
+
   </style>
 </head>
 <body>
