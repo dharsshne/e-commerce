@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Dharshu’s Finds ✨</title>
   <style>
-    
     body {
       font-family: "Poppins", sans-serif;
       margin: 0;
@@ -84,7 +83,6 @@
       background-color: #ff7fa5;
     }
 
-    /* Products section */
     section.products {
       padding: 40px 20px;
       text-align: center;
@@ -97,38 +95,39 @@
       color: #222;
     }
 
-    .product-list {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
       gap: 25px;
+      justify-items: center;
     }
 
-    .product {
+    .product-card {
       background: #fff;
       border-radius: 15px;
       box-shadow: 0 3px 8px rgba(0,0,0,0.1);
-      width: 220px;
       padding: 15px;
       text-align: center;
+      width: 100%;
+      max-width: 250px;
       transition: transform 0.2s;
     }
 
-    .product:hover {
+    .product-card:hover {
       transform: translateY(-5px);
     }
 
-    .product img {
+    .product-card img {
       width: 100%;
       border-radius: 10px;
     }
 
-    .product h3 {
+    .product-card h3 {
       margin: 10px 0 5px;
       font-size: 1.1rem;
     }
 
-    .product p {
+    .product-card p {
       color: #777;
       margin-bottom: 8px;
     }
@@ -138,7 +137,6 @@
       color: #ff5c8a;
     }
 
-    /* Footer */
     footer {
       background-color: #222;
       color: #eee;
@@ -152,90 +150,68 @@
       margin: 5px 0;
     }
 
-  @media (max-width: 768px) {
-  header h1 {
-    font-size: 2rem;
-  }
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2rem;
+      }
 
-  nav a {
-    margin: 0 10px;
-    font-size: 0.9rem;
-  }
+      nav a {
+        margin: 0 10px;
+        font-size: 0.9rem;
+      }
 
-  .hero {
-    padding: 40px 15px;
-  }
+      .hero {
+        padding: 40px 15px;
+      }
 
-  .hero h2 {
-    font-size: 1.5rem;
-  }
+      .hero h2 {
+        font-size: 1.5rem;
+      }
+    }
 
-  .product-list {
-    flex-direction: row;
-    flex-wrap: wrap;
-    justify-content: center;
-  }
+    @media (max-width: 480px) {
+      header {
+        padding: 30px 10px;
+      }
 
-  .product {
-    width: 45%;
-  }
-}
+      header h1 {
+        font-size: 1.6rem;
+      }
 
-/* For mobile phones (width ≤ 480px) */
-@media (max-width: 480px) {
-  header {
-    padding: 30px 10px;
-  }
+      header p {
+        font-size: 0.9rem;
+      }
 
-  header h1 {
-    font-size: 1.6rem;
-  }
+      nav {
+        padding: 8px;
+      }
 
-  header p {
-    font-size: 0.9rem;
-  }
+      nav a {
+        display: inline-block;
+        margin: 5px 8px;
+        font-size: 0.85rem;
+      }
 
-  nav {
-    padding: 8px;
-  }
+      .hero {
+        padding: 30px 10px;
+      }
 
-  nav a {
-    display: inline-block;
-    margin: 5px 8px;
-    font-size: 0.85rem;
-  }
+      .hero h2 {
+        font-size: 1.3rem;
+      }
 
-  .hero {
-    padding: 30px 10px;
-  }
+      .hero p {
+        font-size: 0.9rem;
+      }
 
-  .hero h2 {
-    font-size: 1.3rem;
-  }
-
-  .hero p {
-    font-size: 0.9rem;
-  }
-
-  .product-list {
-    flex-direction: column;
-    align-items: center;
-  }
-
-  .product {
-    width: 80%;
-  }
-
-  footer {
-    font-size: 0.8rem;
-    padding: 15px 5px;
-  }
-}
-
+      footer {
+        font-size: 0.8rem;
+        padding: 15px 5px;
+      }
+    }
   </style>
 </head>
 <body>
-
   <header>
     <h1>Dharshu’s Finds ✨</h1>
     <p>Where every item feels a little special 💫</p>
@@ -257,28 +233,27 @@
 
   <section class="products">
     <h2>✨ Featured Picks ✨</h2>
-
-    <div class="product-list">
-      <div class="product">
-        <img src="images/totebags.jpeg" alt="Tote Bag">
+    <div class="product-grid">
+      <article class="product-card">
+        <img src="images/totebags.jpeg" alt="Soft Cotton Tote">
         <h3>Soft Cotton Tote</h3>
         <p>Eco-friendly everyday bag</p>
         <span class="price">₹499</span>
-      </div>
+      </article>
 
-      <div class="product">
-        <img src="images/charm.jpeg" alt="Bracelet">
+      <article class="product-card">
+        <img src="images/charm.jpeg" alt="Charm Bracelet">
         <h3>Charm Bracelet</h3>
         <p>Minimal gold-plated design</p>
         <span class="price">₹699</span>
-      </div>
+      </article>
 
-      <div class="product">
-        <img src="images/dream.jpg" alt="Notebook">
+      <article class="product-card">
+        <img src="images/dream.jpg" alt="Dream Journal">
         <h3>Dream Journal</h3>
         <p>Softcover | 120 pages</p>
         <span class="price">₹299</span>
-      </div>
+      </article>
     </div>
   </section>
 
@@ -286,6 +261,5 @@
     <p>&copy; 2025 Dharshu’s Finds. All Rights Reserved.</p>
     <p>Follow us on 🌸 Instagram | 💌 hello@dharshufinds.com</p>
   </footer>
-
 </body>
 </html>
